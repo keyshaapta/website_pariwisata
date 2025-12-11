@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f5f5;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+}
+
+.lgn {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mix {
+    display: flex;
+    
+    width: 100%;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    
+    background: white;
+    position: relative;
+}
+
+.atr {
+    flex: 1;
+    background-color: #C68E3A;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; 
+    
+    padding-right: 0; 
+    height: 585px;
+    position: relative;
+}
+
+.atr img {
+    max-width: 550px;
+    height: auto;
+    height: 455px;
+    object-fit: contain;
+    position: relative;
+    right: 0px; 
+    z-index: 10;
+    filter: drop-shadow(-10px 10px 20px rgba(0, 0, 0, 0.2)); 
+}
+
+.background {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 40px;
+    padding-left: 90px; 
+    background: white;
+}
+
+.card {
+    width: 100%;
+    max-width: 500px;
+}
+
+.card h1 {
+    text-align: center;
+    color: #C68E3A;
+    font-size:50px;
+    font-weight: 700;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+}
+
+.card input {
+    width: 100%;
+    padding: 10px 5px;
+    font-size: 16px;
+    border: none;
+    border-bottom: 2px solid #e0e0e0;
+    margin-bottom: 30px;
+    font-family: 'Poppins', sans-serif;
+    transition: border-color 0.3s ease;
+    background: transparent;
+}
+
+.card input:focus {
+    outline: none;
+    border-bottom-color: #C68E3A;
+}
+
+.card input::placeholder {
+    color: #999;
+}
+
+.card button {
+    width: 100%;
+    padding: 10px;
+    background-color: #C68E3A;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(198, 142, 58, 0.3);
+}
+
+.card button:hover {
+    background-color: #b37d32;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(198, 142, 58, 0.4);
+}
+
+.card button:active {
+    transform: translateY(0);
+}
+
+.card p {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+}
+
+.card p a {
+    color: #C68E3A;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.card p a:hover {
+    color: #b37d32;
+    text-decoration: underline;
+}
+
+.alert {
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        .alert-error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        .alert-success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
